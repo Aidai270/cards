@@ -1,0 +1,235 @@
+html{
+   background: rgb(226, 226, 226);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.roundlab{
+   background: white; 
+   width: 310px;
+   border: 1px solid rgb(24, 101, 152);
+   margin: 80px auto;
+   border-radius: 20px;
+}
+.roundlab img{
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-top-right-radius: 20px;
+    border-top-left-radius: 20px;
+}
+.text{
+    padding: 20px;
+    color: rgb(24, 101, 152);
+    font-size: 15px;
+}
+.text h2{
+    padding-top: 10px;    
+}
+.roundlab button{
+    width: 100%;
+    color: #ffffff;
+    background: rgb(57, 152, 215);
+    font-size: 20px;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+
+
+
+
+.nike{
+    background: #ffffff;
+    width: 400px;
+    border: 1px solid black;
+    margin: 80px auto;
+    border-radius: 15px;
+}
+.nike img{
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+}
+.bu1{
+    margin: 10px 5px 20px 20px;
+    border-radius: 3px;
+    font-size: 13px;
+    padding: 3px 9px;
+}
+.bu2{
+    border-radius: 3px;
+    font-size: 13px;
+    padding: 3px 9px;
+}    
+.bu3{
+    background: rgb(10, 153, 189);
+    color: #ffffff;
+    width: 90%;
+    margin: 8px 20px 10px 20px ;
+    padding: 8px 0px;
+    font-size: 15px;
+    border-radius: 7px;
+}
+.niketext{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.niketext p{
+    font-size: 20px;
+    margin-left: 20px;
+    margin-bottom: 40px;
+    line-height: 27px ;
+}
+.niketext h2{
+    margin-bottom: 8px;
+}
+.niketext h1,h2,h4{
+    margin-left: 20px ; 
+}
+
+
+
+
+
+.burger{
+    background: #ffffff;
+    width: 500px;
+    margin: 80px auto;
+    border-radius: 20px;
+}
+.burger img{
+    width: 90%;
+    object-fit: cover;
+    margin: 25px;
+    margin-bottom: 15px;
+    border-radius: 15px;
+}
+.burgertext{
+    margin-left: 25px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.name{
+    margin-bottom: 25px;
+}
+.price{
+    color: rgb(0, 218, 0);
+}
+.bur{
+    font-size: 20px;
+    padding: 10px 0px;
+    width: 90%;
+    margin: 25px;
+    border-radius: 15px;
+    background: rgba(0, 218, 0, 0.255);
+    border-color: #ffffff;
+}
+
+
+
+
+
+.t-shirt{
+    background: #ffffff;
+    width: 400px;
+    margin: 80px auto;
+    border: 1px solid rgb(10, 153, 189);
+    border-radius: 15px;
+}
+.t-shirt img{
+    width: 100%;
+    height: 410px;
+    object-fit: cover;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+}
+.down{
+    margin-left:  20px;
+}
+.down h1{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.color{
+    font-size: 23px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.pink{
+    color:rgb(255, 133, 153);
+    font-size: 23px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.blue{
+    color: rgb(8, 127, 141);
+    font-size: 23px;
+    margin-bottom: 10px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.ran{
+    margin-left: 87px;
+}
+.size{
+    font-size: 23px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.h3{
+    margin: 10px 0px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.t{
+   padding: 10px 10px;
+    font-size: 20px;
+    background: #ffffff;
+    margin: 10px 0px 20px 20px;
+    border-color: #ffffff; 
+}
+.tt{
+    color: #ffffff;
+    padding: 10px 10px;
+    font-size: 20px;
+    background: rgb(54, 158, 203);
+    border-radius: 10px;
+    margin: 10px 0px 20px 0px;
+    border-color: #ffffff;
+}
+
+
+
+
+
+.watch{
+    background: #ffffff;
+    width: 400px;
+    margin: 80px auto;
+}
+.watch img{
+   width: 50%;
+   margin-top: 20px;
+   margin-right: 0px;
+   margin-bottom: 30px;
+   margin-left: 95px;
+}
+.tex{
+    margin: 15px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.tex h4{
+    margin-bottom: 15px;
+    color: rgb(212, 149, 3);
+}
+.tex h3{
+    margin-left: 20px;
+}
+.wat{
+    width: 90%;
+    margin: 10px 10px 20px 20px ;
+    padding: 5px 0px;
+    font-size: 18px;
+    background: rgb(212, 149, 3);
+    border-color: #ffffff;
+    color: #ffffff;
+    border-radius: 10px;
+}
+
